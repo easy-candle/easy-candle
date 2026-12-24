@@ -87,6 +87,12 @@ export const SYMBOL_GROUPS: SymbolGroup[] = [
         group: 'crypto'
       },
       {
+        id: 'xnousdt',
+        label: 'XNO/USDT',
+        binanceSymbol: 'XNOUSDT',
+        group: 'crypto'
+      },
+      {
         id: 'atomusdt',
         label: 'ATOM/USDT',
         binanceSymbol: 'ATOMUSDT',
